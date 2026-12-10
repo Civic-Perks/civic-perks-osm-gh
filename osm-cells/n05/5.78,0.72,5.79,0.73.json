@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":5.78,"west":0.72,"north":5.79,"east":0.73},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/225854442",5.78361,0.72163,"","amenity/parking"],["node/910448907",5.78379,0.72127,"Anyanui Ferry","amenity/ferry_terminal"]]}

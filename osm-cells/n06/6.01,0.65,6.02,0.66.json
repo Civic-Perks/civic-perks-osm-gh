@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":6.01,"west":0.65,"north":6.02,"east":0.66},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/8544143614",6.01717,0.65237,"","amenity/school"],["way/972052772",6.01851,0.65177,"Amazing Stop","highway/rest_area"]]}
