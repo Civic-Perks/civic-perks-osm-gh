@@ -4,8 +4,9 @@ The named places and the cities of **Ghana** (GH), cut so
 a map can read one part at a time. Every row is `[id, lat, lon, name, kind]`: the OSM id,
 the point, the name and the tag pair that draws it.
 
-- 62,372 places in 5 part(s) of this repository
-- 9,554 cities, towns, villages and hamlets in 1 file(s) under `cities/`
+- 62,440 places in 5 part(s) of this repository
+- 9,555 cities, towns, villages and hamlets in 1 file(s) under `cities/`
+- 4,377 transport stops and 583 route relations under `transport/` (stops `[id, lat, lon, name, kind, mode, routeIds[]]`; routes `[routeId, mode, ref, name, from, to, operator, colour, destinations[], stops[]]`)
 - source: OpenStreetMap, Geofabrik extract
 - licence: ODbL-1.0 — data © OpenStreetMap contributors
 
@@ -15,7 +16,7 @@ country's OpenStreetMap extract by `mirror/country_jobs/` in the Civic Perks rep
 
 ## Cities
 
-The cities and towns this repository names — **14 cities**, **549 towns** and 8,991 smaller settlements, 9,554 rows in all:
+The cities and towns this repository names — **14 cities**, **550 towns** and 8,991 smaller settlements, 9,555 rows in all:
 
 | City | Kind | Latitude | Longitude |
 | --- | --- | ---: | ---: |
@@ -76,12 +77,12 @@ The cities and towns this repository names — **14 cities**, **549 towns** and 
 | Agbozume | town | 6.0785 | 1.0345 |
 | Agogo | town | 6.8009 | -1.0847 |
 | Agogoso | town | 6.6063 | -2.0660 |
-| Agomaya | town | 6.1491 | 0.0159 |
 | Agona | town | 6.9327 | -1.4900 |
 | Agona Nsaba | town | 5.6451 | -0.7501 |
 | Agona Swedru | town | 5.5344 | -0.7008 |
 | Agona-Nkwanta | town | 4.8902 | -1.9664 |
 | Agordeke | town | 7.0565 | 0.1196 |
+| Agormanya | town | 6.1491 | 0.0159 |
 | Agorweme | town | 6.0795 | 0.8531 |
 | Agyemandiem | town | 6.5807 | -2.7941 |
 | Ahamasu | town | 7.7293 | 0.5522 |
@@ -320,7 +321,7 @@ The cities and towns this repository names — **14 cities**, **549 towns** and 
 | Kade | town | 6.1000 | -0.8383 |
 | Kadjebi | town | 7.5259 | 0.4761 |
 | Kajaji | town | 7.7842 | -0.2280 |
-| Kaleo | town | 10.1738 | -2.5407 |
+| Kaleo | town | 10.1738 | -2.5406 |
 | Kamompa | town | 8.0592 | -1.2710 |
 | Kaparigu | town | 10.2951 | -0.6345 |
 | Karaga | town | 9.9268 | -0.4317 |
@@ -411,6 +412,7 @@ The cities and towns this repository names — **14 cities**, **549 towns** and 
 | Mpohor | town | 4.9706 | -1.8928 |
 | Mpraeso | town | 6.5966 | -0.7334 |
 | Nadowli | town | 10.3720 | -2.6642 |
+| Naga | town | 10.6014 | -1.0274 |
 | Nakpanduri | town | 10.6322 | -0.1801 |
 | Nakpayili | town | 8.7543 | 0.0545 |
 | Nalerigu | town | 10.5255 | -0.3702 |
@@ -546,7 +548,7 @@ The cities and towns this repository names — **14 cities**, **549 towns** and 
 | Tsito Awudome | town | 6.5299 | 0.2790 |
 | Tuobodom | town | 7.6397 | -1.9039 |
 | Twifo Hemang | town | 5.4866 | -1.5319 |
-| Twifo Mampong | town | 5.5232 | -1.5555 |
+| Twifo Mampong | town | 5.5229 | -1.5558 |
 | Twifo Praso | town | 5.6116 | -1.5497 |
 | Vakpo | town | 6.8564 | 0.2847 |
 | Vume | town | 6.0079 | 0.5540 |

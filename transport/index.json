@@ -1,0 +1,36 @@
+{
+ "schema": "civic-perks.osm-transport/country/1",
+ "country": {
+  "iso": "GH",
+  "name": "Ghana"
+ },
+ "at": "2026-12-23T10:35:16Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors",
+ "count": 4377,
+ "parts": [
+  {
+   "file": "transport/stops/part-0001.json",
+   "count": 4377,
+   "bytes": 584389,
+   "south": 4.7566,
+   "north": 11.06
+  }
+ ],
+ "bytes": 584389,
+ "maxBytesPerPart": 900000,
+ "row": "[id, lat, lon, name, kind, mode, routeIds[]]",
+ "routes": {
+  "count": 583,
+  "parts": [
+   {
+    "file": "transport/routes/part-0001.json",
+    "count": 583,
+    "bytes": 329885
+   }
+  ],
+  "bytes": 329885,
+  "row": "[routeId, mode, ref, name, from, to, operator, colour, destinations[], stops[]]"
+ }
+}
